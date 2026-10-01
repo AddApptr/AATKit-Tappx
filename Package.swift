@@ -20,7 +20,7 @@ let package = Package(
     ],
     dependencies: [
         // Mark: Dependencies Begin
-        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.18.0-beta3"),
+        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.18.0"),
         // Mark: Dependencies End
     ],
     // Mark: Targets
@@ -39,18 +39,18 @@ let package = Package(
         // Mark: Binary Targets
         .binaryTarget(
             name: "AATTappxAdapter",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.18.0-beta3/AATTappxAdapter.zip",
-            checksum: "f4ea5ac7fe660adc1f948e2231211a4a380dc7d263ecebc8ead4dd4f851b571d"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.18.0/AATTappxAdapter.zip",
+            checksum: "41bce00deeee0c4a72f4f0b70427ba6e68745afc842d96cf2b048b2695fe05fd"
         ),
         .binaryTarget(
             name: "AATTappxFramework",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.18.0-beta3/TappxFramework.zip",
-            checksum: "606c59051af9e040f2cbcd456b05af7b4a97798866f588b45046905bde2465fb"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.18.0/TappxFramework.zip",
+            checksum: "50b78b2e4a934e7c8f0c3a7b295fcacdfc3531b55864e7c5cdc6d5e4525684c9"
         ),
         .binaryTarget(
             name: "AATOMSDK_Tappx",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.18.0-beta3/OMSDK_Tappx.zip",
-            checksum: "2c40a934fc9ef987bf90278161aac91667d655d852f860d3258b5610713a6cfa"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.18.0/OMSDK_Tappx.zip",
+            checksum: "7c2239dea5cedf990f36377f87f702f2bd61ceee1400f639255eab05db17fbc8"
         ),
     ]
 )
